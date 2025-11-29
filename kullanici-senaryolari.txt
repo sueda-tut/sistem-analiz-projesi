@@ -1,0 +1,5 @@
+KULLANICI SENARYOLARI
+1) Kullanıcı giriş yapar.
+2) Ana panele yönlendirilir.
+3) Veri ekleme işlemi yapabilir.
+4) Rapor talebi oluşturabilir.

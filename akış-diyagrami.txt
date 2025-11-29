@@ -1,0 +1,2 @@
+SİSTEM AKIŞ DİYAGRAMI
+Giriş --> Doğrulama --> Yetki Kontrolü --> İşlemler --> Çıkış 

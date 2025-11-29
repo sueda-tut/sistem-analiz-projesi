@@ -1,0 +1,10 @@
+# Geçici dosyalar 
+*.log
+*.tmp
+
+# Sistem dosyaları
+.DS_Store
+
+# Editor klasörleri
+.vscode/
+.idea/

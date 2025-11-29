@@ -1,0 +1,5 @@
+SİSTEM GEREKSİNİMLERİ
+- Kullanıcı sisteme giriş yapabilmeli.
+- Veri tabanına bilgi eklenebilmeli.
+- Admin paneli bulunmalı.
+
